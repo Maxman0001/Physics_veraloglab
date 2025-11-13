@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Nov 12 21:44:35 2025
+# Process ID         : 52004
+# Current directory  : /home/pkumar/project_2/project_2.runs/synth_1
+# Command line       : vivado -log lab5_b.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab5_b.tcl
+# Log file           : /home/pkumar/project_2/project_2.runs/synth_1/lab5_b.vds
+# Journal file       : /home/pkumar/project_2/project_2.runs/synth_1/vivado.jou
+# Running On         : physlin17
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz
+# CPU Frequency      : 3467.202 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 33555 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35703 MB
+# Available Virtual  : 33276 MB
+#-----------------------------------------------------------
+source lab5_b.tcl -notrace
